@@ -1,0 +1,44 @@
+{
+  "name": "n8n-nodes-jobpostingsapi",
+  "version": "1.1.0",
+  "description": "Official n8n Community & AI Agent Node for JobPostingsAPI.com — Search 18M+ verified B2B job postings across Workday, Greenhouse, Lever, Ashby & LinkedIn for outbound sales signals.",
+  "author": "JobPostingsAPI Engineering <support@jobpostingsapi.com>",
+  "license": "MIT",
+  "homepage": "https://jobpostingsapi.com/integrations",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jobpostingsapi/n8n-nodes-jobpostingsapi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jobpostingsapi/n8n-nodes-jobpostingsapi/issues"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "jobs-api",
+    "b2b-leads",
+    "hiring-signals",
+    "workday",
+    "greenhouse",
+    "lever"
+  ],
+  "main": "index.js",
+  "files": [
+    "dist",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/JobPostingsApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/JobPostingsApi/JobPostingsApi.node.js"
+    ]
+  }
+}
